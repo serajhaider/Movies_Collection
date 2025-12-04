@@ -1,0 +1,170 @@
+/* ------------------------------
+   GLOBAL STYLES
+------------------------------ */
+body {
+    font-family: "Poppins", Arial, sans-serif;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    margin: 0;
+    padding: 30px;
+    color: #fff;
+}
+
+/* Smooth fade-in */
+* {
+    animation: fadeIn 0.4s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+h1, h2, h3 {
+    text-align: center;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+/* ------------------------------
+   FORM CARD
+------------------------------ */
+form {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(12px);
+    padding: 25px;
+    max-width: 500px;
+    margin: 0 auto;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+    color: #fff;
+}
+
+form input {
+    width: 100%;
+    margin: 10px 0;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+    font-size: 1rem;
+}
+
+form input:focus {
+    box-shadow: 0 0 10px rgba(255,255,255,0.4);
+}
+
+/* Add Movie Button */
+form button {
+    width: 100%;
+    padding: 12px;
+    background: #00d4ff;
+    background: linear-gradient(90deg, #00d4ff, #007bff);
+    border: none;
+    color: #fff;
+    font-size: 1rem;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 10px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+form button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 212, 255, 0.5);
+}
+
+/* ------------------------------
+   SEARCH BAR
+------------------------------ */
+#search-input {
+    width: 90%;
+    max-width: 500px;
+    display: block;
+    margin: 25px auto;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+}
+
+#search-input:focus {
+    box-shadow: 0 0 12px rgba(255,255,255,0.5);
+}
+
+/* ------------------------------
+   MOVIE LIST
+------------------------------ */
+#movie-list {
+    max-width: 750px;
+    margin: 30px auto;
+}
+
+/* Movie Card */
+.movie-item {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    padding: 18px;
+    margin-bottom: 15px;
+    border-radius: 15px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.25);
+    color: #f0f0f0;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: 0.3s ease;
+}
+
+.movie-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(255,255,255,0.2);
+}
+
+.movie-item p {
+    margin: 0;
+    font-size: 1.05rem;
+}
+
+/* ------------------------------
+   ACTION BUTTONS
+------------------------------ */
+.movie-item button {
+    margin-left: 10px;
+    padding: 8px 12px;
+    font-size: 0.9rem;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+    color: #fff;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+/* Edit Button */
+.movie-item .edit-btn {
+    background: linear-gradient(90deg, #ffa41b, #ff7a00);
+}
+
+.movie-item .edit-btn:hover {
+    box-shadow: 0 6px 20px rgba(255, 164, 27, 0.6);
+    transform: scale(1.05);
+}
+
+/* Delete Button */
+.movie-item .delete-btn {
+    background: linear-gradient(90deg, #ff4d4d, #d90429);
+}
+
+.movie-item .delete-btn:hover {
+    box-shadow: 0 6px 20px rgba(255, 77, 77, 0.6);
+    transform: scale(1.05);
+}
+
+/* No Movies Found Message */
+#movie-list p {
+    text-align: center;
+    color: #eee;
+    font-size: 1rem;
+}
